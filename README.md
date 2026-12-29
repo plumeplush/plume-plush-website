@@ -20,7 +20,3 @@ The enquiry form needs a `RESEND_API_KEY` secret on the host. Never put the key 
 ## Preview on a computer
 
 `cd website && python3 -m http.server 8000`, then open http://localhost:8000 (the form does not send from there).
-
-## Before launch
-
-Remove "Private website concept · Not the live website" from the footer in `website/index.html`.
