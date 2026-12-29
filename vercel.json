@@ -1,3 +1,12 @@
 {
-  "framework": "nextjs"
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "website",
+  "redirects": [
+    { "source": "/about", "destination": "/#atelier", "permanent": false },
+    { "source": "/services", "destination": "/#expertise", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/book", "destination": "/#contact", "permanent": false }
+  ]
 }

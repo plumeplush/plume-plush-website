@@ -1,19 +1,7 @@
-# Next.js
-.next/
-out/
-
-# Dependencies
 node_modules/
-
-# Build outputs
-dist/
-
-# Vercel
 .vercel
-
-# Env files
-.env*.local
+.wrangler
 .env
-
-# OS
+.env*.local
+.dev.vars
 .DS_Store
