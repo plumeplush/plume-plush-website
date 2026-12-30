@@ -90,3 +90,10 @@ dialog .close{z-index:3}
 .contact-direct{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;margin-top:34px;font-size:14px}
 .contact-direct a{border-bottom:1px solid var(--gold);padding-bottom:4px}
 @media(max-width:760px){.enquiry{grid-template-columns:1fr;gap:22px}.contact-direct{flex-direction:column;align-items:center}}
+
+/* Project photography: intentional crop points; full images in the galleries. */
+.project[data-project="lv"] img{object-position:center 12%}
+.project[data-project="kintsugi"] img{object-position:center 94%}
+.project[data-project="lvpaper"] img{object-position:center 58%}
+.craft-grid article img[src$="calligraphy-emerald-place-cards.webp"]{object-position:center 78%}
+.gallery-thumbs{flex-wrap:wrap}
